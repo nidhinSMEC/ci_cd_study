@@ -1,0 +1,9 @@
+{
+  "name": "node-react-monorepo",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "build": "npm run build --workspaces"
+  }
+}
